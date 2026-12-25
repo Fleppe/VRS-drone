@@ -78,22 +78,15 @@ flowchart LR
 
 >  Používaj výhradne súbory s príponou .elf.
 
-### Port sa nezobrazuje (Linux)
+### Port sa nezobrazuje
 
-Over, či systém dosku vidí:
-
-```bash
-lsusb -d 0483:df11
-```
-
-- **Príkaz nič nevypíše:** doska nie je v režime DFU. Zopakuj krok 1 alebo skús iný USB kábel (musí byť dátový).
-- **Príkaz dosku vypíše:** chýbajú práva k USB. Nastav pravidlá udev:
+- najskor over ci vobec system dosku vidi a ci mas datovy kabel
+- ak j usystem vidi tak s najvecsou pravdepodobnostou ide o chybajuce prava k USB, nastav ich takto:
 
 ```bash
 sudo cp ~/STMicroelectronics/STM32Cube/STM32CubeProgrammer/Drivers/rules/50-usb-conf.rules /etc/udev/rules.d/
 sudo udevadm control --reload-rules
 ```
-
 Potom dosku odpoj a znova pripoj s podržaným tlačidlom BOOT.
 
 Ak sa po tomto návode podarí niekomu niečo doj**** s bootloaderom, tak ja už neviem...
