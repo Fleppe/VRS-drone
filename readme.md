@@ -103,7 +103,7 @@ Ak sa po tomto návode podarí niekomu niečo doj**** s bootloaderom, tak ja už
 
 **Základné ovládače**
 - [X] Nastavenie CLK a vytvorenmie projektu
-- [] Test nahratia kodu do FC
+- [ ] Test nahratia kodu do FC
 - [ ] Meranie napätia batérie pomocou A/D prevodníka
 - [ ] Meranie odberu prúdu pomocou A/D prevodníka
 - [ ] Výpočet stavu batérie v % z údajov nameraných A/D prevodníkom
