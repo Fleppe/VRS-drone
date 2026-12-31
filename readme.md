@@ -126,3 +126,10 @@ Ak sa po tomto návode podarí niekomu niečo doj**** s bootloaderom, tak ja už
 **Let**
 - [ ] Failsafe: bezpečné pristátie pri poklese batérie pod 15 %
 - [ ] Test letu a držanie výšky
+
+## Poznámky
+
+- Nastavil som frekvencie zberníc **AHB** a **APB**. **Nemeňte ich.** Ak ich chcete zmeniť, najskôr sa poraďte.
+- Pri programovaní si vždy vytvorte novú branch z branche `develop`. Keď implementujete novú funkciu, vytvorte merge request do branche `develop`.
+- Do branche `main` budeme mergovať až vtedy, keď bude dron fungovať.
+- Kód píšte len medzi komentáre `/* USER CODE BEGIN */` a `/* USER CODE END */`. Ak ho napíšete inde, po opätovnom vygenerovaní projektu v CubeMX sa vaše zmeny vymažú.
