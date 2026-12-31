@@ -97,11 +97,13 @@ Ak sa po tomto návode podarí niekomu niečo doj**** s bootloaderom, tak ja už
 ## Stav vypracovania
 
 **Príprava**
-- [ ] Vypracovanie špecifikácie
-- [ ] Požičanie dronu od Tomáša
-- [ ] Naštudovanie hardvéru dronu
+- [X] Vypracovanie špecifikácie
+- [X] Požičanie dronu od Tomáša
+- [X] Naštudovanie hardvéru dronu
 
 **Základné ovládače**
+- [X] Nastavenie CLK a vytvorenmie projektu
+- [] Test nahratia kodu do FC
 - [ ] Meranie napätia batérie pomocou A/D prevodníka
 - [ ] Meranie odberu prúdu pomocou A/D prevodníka
 - [ ] Výpočet stavu batérie v % z údajov nameraných A/D prevodníkom
