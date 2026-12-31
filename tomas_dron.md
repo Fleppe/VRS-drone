@@ -80,8 +80,8 @@ flowchart LR
 
 ### Port sa nezobrazuje
 
-- najskor over ci vobec system dosku vidi a ci mas datovy kabel
-- ak j usystem vidi tak s najvecsou pravdepodobnostou ide o chybajuce prava k USB, nastav ich takto:
+- Najskôr over, či systém dosku vôbec vidí a či máš dátový kábel.
+- Ak ju systém vidí, s najväčšou pravdepodobnosťou ide o chýbajúce práva k USB. Nastav ich takto:
 
 ```bash
 sudo cp ~/STMicroelectronics/STM32Cube/STM32CubeProgrammer/Drivers/rules/50-usb-conf.rules /etc/udev/rules.d/
@@ -105,8 +105,9 @@ Ak sa po tomto návode podarí niekomu niečo doj**** s bootloaderom, tak ja už
 - [ ] Meranie napätia batérie pomocou A/D prevodníka
 - [ ] Meranie odberu prúdu pomocou A/D prevodníka
 - [ ] Výpočet stavu batérie v % z údajov nameraných A/D prevodníkom
-- [ ] Ovládanie motorov pomocou PWM
+- [ ] Kalibracia ESC 
 - [ ] Test motorov (bez vrtúľ)
+- [ ] Ovládanie motorov pomocou PWM
 - [ ] Driver pre IMU (čítanie a spracovanie dát)
 
 **Komunikácia**
