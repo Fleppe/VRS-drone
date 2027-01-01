@@ -1,3 +1,5 @@
 Debug/
 Release/
 build/
+.metadata/
+drone/drone/.settings/language.settings.xml
